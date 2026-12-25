@@ -9,7 +9,7 @@
 将 [novel-writing-cn](skills/novel-writing-cn/) 整个目录放入 `~/.agents/skills/`，保留子目录。已有同名技能时先比较版本。以下是 Skills CLI 的安装命令。
 
 ```sh
-npx skills add starCarlos/novel-writing-cn --skill novel-writing-cn
+npx skills add Suvun/novel-writing-cn --skill novel-writing-cn
 ```
 
 可以在支持 Skill 的助手里试试以下请求。
@@ -36,6 +36,6 @@ python3 -B -m unittest discover -s tests -v
 
 ## 安装包与许可
 
-[下载 v1.0.0](https://github.com/starCarlos/novel-writing-cn/releases/tag/skill-v1.0.0) 并对照 SHA256SUMS 校验。把 ZIP 解压到新建的 `novel-writing-cn` 文件夹，确认 `novel-writing-cn/SKILL.md` 位于技能目录下。如果已经安装同名技能，请先比较版本。
+[下载 v1.0.0](https://github.com/Suvun/novel-writing-cn/releases/tag/skill-v1.0.0) 并对照 SHA256SUMS 校验。把 ZIP 解压到新建的 `novel-writing-cn` 文件夹，确认 `novel-writing-cn/SKILL.md` 位于技能目录下。如果已经安装同名技能，请先比较版本。
 
 GitHub 源码和这里提供的 ZIP 使用 [MIT](LICENSE)。ClawHub 单独分发的 `novel-writing-cn` 完整技能包另按 MIT-0 授权。许可仅适用于分发的技能内容，不涉及使用者的材料。
